@@ -1,0 +1,5 @@
+metric,padim_mean,patchcore_mean,diff_pc_minus_padim
+image_AUROC,0.8346,0.9588,0.1242
+image_F1Score,0.6888,0.9096,0.2208
+pixel_AUROC,0.7834,0.9778,0.1944
+pixel_AUPRO,0.6203,0.9199,0.2996
