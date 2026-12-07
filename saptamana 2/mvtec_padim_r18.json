@@ -1,0 +1,15 @@
+{"model": "padim_r18", "category": "bottle", "seed": 42, "fit_sec": 14.9, "test_sec": 6.7, "peak_vram_gb": 0.92, "image_AUROC": 0.9909, "image_F1Score": 0.9412, "pixel_AUROC": 0.9283, "pixel_AUPRO": 0.8526}
+{"model": "padim_r18", "category": "cable", "seed": 42, "fit_sec": 18.6, "test_sec": 13.6, "peak_vram_gb": 0.94, "image_AUROC": 0.7708, "image_F1Score": 0.4407, "pixel_AUROC": 0.5978, "pixel_AUPRO": 0.3254}
+{"model": "padim_r18", "category": "capsule", "seed": 42, "fit_sec": 16.3, "test_sec": 11.3, "peak_vram_gb": 0.93, "image_AUROC": 0.7611, "image_F1Score": 0.4286, "pixel_AUROC": 0.7668, "pixel_AUPRO": 0.4481}
+{"model": "padim_r18", "category": "carpet", "seed": 42, "fit_sec": 22.9, "test_sec": 10.8, "peak_vram_gb": 1.02, "image_AUROC": 0.9701, "image_F1Score": 0.9667, "pixel_AUROC": 0.9825, "pixel_AUPRO": 0.9455}
+{"model": "padim_r18", "category": "grid", "seed": 42, "fit_sec": 15.6, "test_sec": 6.0, "peak_vram_gb": 1.0, "image_AUROC": 0.8267, "image_F1Score": 0.7253, "pixel_AUROC": 0.7609, "pixel_AUPRO": 0.5818}
+{"model": "padim_r18", "category": "hazelnut", "seed": 42, "fit_sec": 31.5, "test_sec": 10.8, "peak_vram_gb": 1.17, "image_AUROC": 0.6673, "image_F1Score": 0.5143, "pixel_AUROC": 0.6686, "pixel_AUPRO": 0.4309}
+{"model": "padim_r18", "category": "leather", "seed": 42, "fit_sec": 19.0, "test_sec": 10.1, "peak_vram_gb": 0.97, "image_AUROC": 0.999, "image_F1Score": 0.9834, "pixel_AUROC": 0.9763, "pixel_AUPRO": 0.9608}
+{"model": "padim_r18", "category": "metal_nut", "seed": 42, "fit_sec": 12.0, "test_sec": 8.1, "peak_vram_gb": 0.93, "image_AUROC": 0.9223, "image_F1Score": 0.9231, "pixel_AUROC": 0.8461, "pixel_AUPRO": 0.7746}
+{"model": "padim_r18", "category": "pill", "seed": 42, "fit_sec": 16.3, "test_sec": 12.4, "peak_vram_gb": 1.0, "image_AUROC": 0.5911, "image_F1Score": 0.1325, "pixel_AUROC": 0.5173, "pixel_AUPRO": 0.2181}
+{"model": "padim_r18", "category": "screw", "seed": 42, "fit_sec": 19.8, "test_sec": 11.4, "peak_vram_gb": 1.07, "image_AUROC": 0.6313, "image_F1Score": 0.1395, "pixel_AUROC": 0.583, "pixel_AUPRO": 0.2685}
+{"model": "padim_r18", "category": "tile", "seed": 42, "fit_sec": 15.4, "test_sec": 9.8, "peak_vram_gb": 0.95, "image_AUROC": 0.9226, "image_F1Score": 0.7681, "pixel_AUROC": 0.6318, "pixel_AUPRO": 0.4925}
+{"model": "padim_r18", "category": "toothbrush", "seed": 42, "fit_sec": 5.8, "test_sec": 5.3, "peak_vram_gb": 0.71, "image_AUROC": 0.7792, "image_F1Score": 0.871, "pixel_AUROC": 0.9837, "pixel_AUPRO": 0.8735}
+{"model": "padim_r18", "category": "transistor", "seed": 42, "fit_sec": 16.7, "test_sec": 9.8, "peak_vram_gb": 0.93, "image_AUROC": 0.9167, "image_F1Score": 0.7647, "pixel_AUROC": 0.8045, "pixel_AUPRO": 0.5682}
+{"model": "padim_r18", "category": "wood", "seed": 42, "fit_sec": 20.5, "test_sec": 7.6, "peak_vram_gb": 0.97, "image_AUROC": 0.8566, "image_F1Score": 0.9206, "pixel_AUROC": 0.8644, "pixel_AUPRO": 0.8474}
+{"model": "padim_r18", "category": "zipper", "seed": 42, "fit_sec": 14.0, "test_sec": 9.8, "peak_vram_gb": 0.96, "image_AUROC": 0.9137, "image_F1Score": 0.8119, "pixel_AUROC": 0.8394, "pixel_AUPRO": 0.7164}
